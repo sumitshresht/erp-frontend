@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* You can still add your custom global CSS down here */
+body {
+  background-color: #f9fafb; /* Tailwind's bg-gray-50 */
+  color: #111827; /* Tailwind's text-gray-900 */
+}
